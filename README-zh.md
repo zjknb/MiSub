@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**一个聚焦订阅节点管理、多客户端订阅生成、内置模板输出与转换链路编排的工具114514**
+**一个聚焦订阅节点管理、多客户端订阅生成、内置模板输出与转换链路编排的工具**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-orange.svg)](https://pages.cloudflare.com/)
